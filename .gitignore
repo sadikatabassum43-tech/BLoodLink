@@ -1,0 +1,6 @@
+bloodlink
+data/*.txt
+backup/*
+!data/.gitkeep
+!backup/.gitkeep
+
